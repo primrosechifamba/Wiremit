@@ -1,0 +1,8 @@
+*
+!requirements.txt
+!wiremit/
+!wiremit/*.py
+!schema.sql
+!seed.sql
+!tests/
+!tests/*.py
